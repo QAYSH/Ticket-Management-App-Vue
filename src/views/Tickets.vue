@@ -130,7 +130,7 @@
           </h2>
         </div>
         <TicketForm
-          :ticket="editingTicket"
+          :ticket="editingTicket || undefined"
           @submit="handleFormSubmit"
           @cancel="closeForm"
         />

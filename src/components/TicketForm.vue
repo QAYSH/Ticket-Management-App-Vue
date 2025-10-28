@@ -10,7 +10,7 @@
         v-model="title"
         placeholder="Enter ticket title"
         :class="['form-input', errors.title ? 'border-destructive' : '']"
-        aria-invalid="!!errors.title"
+       :aria-invalid="!!errors.title"
       />
       <p v-if="errors.title" class="form-error">{{ errors.title }}</p>
     </div>
@@ -38,7 +38,7 @@
         id="status"
         v-model="status"
         :class="['form-input', errors.status ? 'border-destructive' : '']"
-        aria-invalid="!!errors.status"
+        :aria-invalid="!!errors.status"
       >
         <option value="" disabled>Select status</option>
         <option value="open">Open</option>
