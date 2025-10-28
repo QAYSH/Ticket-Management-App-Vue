@@ -1,0 +1,23 @@
+<template>
+  <footer class="border-t border-border bg-card">
+    <div class="container-constrained py-8">
+      <div class="flex flex-col items-center justify-between gap-4 md:flex-row">
+        <div class="text-center md:text-left">
+          <p class="text-sm font-semibold text-foreground">TickBase</p>
+          <p class="text-xs text-muted-foreground">Modern ticket management made simple</p>
+        </div>
+        <div class="flex gap-6 text-xs text-muted-foreground">
+          <a href="#" class="transition-colors hover:text-foreground">Privacy</a>
+          <a href="#" class="transition-colors hover:text-foreground">Terms</a>
+          <a href="#" class="transition-colors hover:text-foreground">Contact</a>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          © {{ new Date().getFullYear() }} TickBase. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+</template>
+
+<script setup lang="ts">
+</script>
